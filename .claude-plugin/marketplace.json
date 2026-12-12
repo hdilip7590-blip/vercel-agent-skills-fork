@@ -1,0 +1,33 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "vercel-agent-skills-fork",
+  "version": "1.0.0",
+  "description": "Personal fork of Vercel Labs agent skills for Claude",
+  "owner": {
+    "name": "Your Name"
+  },
+  "plugins": [
+    {
+      "name": "vercel-react-and-web",
+      "description": "React best practices, composition patterns, web design guidelines, and view transitions from Vercel",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/react-best-practices",
+        "./skills/composition-patterns",
+        "./skills/web-design-guidelines",
+        "./skills/react-view-transitions"
+      ]
+    },
+    {
+      "name": "vercel-deploy-and-optimize",
+      "description": "Deploy to Vercel and audit project performance and costs",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/deploy-to-vercel",
+        "./skills/vercel-optimize"
+      ]
+    }
+  ]
+}
